@@ -1,0 +1,14 @@
+dagster
+dagster-aws
+boto3
+python-dateutil
+celery
+redis
+numpy
+pandas
+pyarrow
+requests
+python-dotenv
+clickhouse-connect
+xgboost
+scikit-learn
