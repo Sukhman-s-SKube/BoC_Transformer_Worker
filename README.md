@@ -1,5 +1,8 @@
 # BoC Policy Decision Classifier (GPU XGBoost Worker)
 
+* Disclaimer * This part of the project (The whole model trainer) is VIBE CODED! The main
+project was to show off the infrastructure and data engineering skill required to build a concept such as this.
+
 Celery worker that trains, evaluates, stores, and serves an XGBoost-based classifier predicting whether the Bank of Canada (BoC) will cut, hold, or raise its policy rate. Training runs on GPU-accelerated XGBoost (`tree_method=gpu_hist`, `predictor=gpu_predictor`); inference is always forced to CPU so the resulting boosters can run on any cluster node without GPU access.
 
 ---
